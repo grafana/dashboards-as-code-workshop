@@ -149,58 +149,48 @@
         }
       }
     },
-    "php@8.3": {
-      "last_modified": "2025-02-23T09:42:26Z",
-      "plugin_version": "0.0.3",
-      "resolved": "github:NixOS/nixpkgs/2d068ae5c6516b2d04562de50a58c682540de9bf#php",
+    "php@8.6.0": {
+      "last_modified": "2026-12-15T06:00:05Z",
+      "plugin_version": "0.0.4",
+      "resolved": "github:NixOS/nixpkgs/082643466abda56ec087bdb1279e1e1777d9c5ca#php86",
       "source": "devbox-search",
-      "version": "8.3.17",
+      "version": "8.6.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/ylpf6kxjj6pv5qi1pzrkfqprw4f6xb1y-php-with-extensions-8.3.17",
+              "path": "/nix/store/0h6gpggzr7z7jq2bhpwqzjxmnnzma7yk-php-with-extensions-8.6.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/ylpf6kxjj6pv5qi1pzrkfqprw4f6xb1y-php-with-extensions-8.3.17"
+          "store_path": "/nix/store/0h6gpggzr7z7jq2bhpwqzjxmnnzma7yk-php-with-extensions-8.6.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/cjja836gryfa1sjhyb14kjwnmcpsindr-php-with-extensions-8.3.17",
+              "path": "/nix/store/74ch5xgcdwf7780ysb0s4wcbw0zvykdi-php-with-extensions-8.6.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/cjja836gryfa1sjhyb14kjwnmcpsindr-php-with-extensions-8.3.17"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/r1pfb2k91jglcs6h3kjjs29i0acy6n0z-php-with-extensions-8.3.17",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/r1pfb2k91jglcs6h3kjjs29i0acy6n0z-php-with-extensions-8.3.17"
+          "store_path": "/nix/store/74ch5xgcdwf7780ysb0s4wcbw0zvykdi-php-with-extensions-8.6.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/piqlam22g29y30lizk0k9bh06k3kka8i-php-with-extensions-8.3.17",
+              "path": "/nix/store/m3yndm8m2z0988azgliwkknld89wg2i1-php-with-extensions-8.6.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/piqlam22g29y30lizk0k9bh06k3kka8i-php-with-extensions-8.3.17"
+          "store_path": "/nix/store/m3yndm8m2z0988azgliwkknld89wg2i1-php-with-extensions-8.6.0"
         }
       }
     },
     "python312@3.12": {
       "last_modified": "2024-06-12T20:55:33Z",
-      "plugin_version": "0.0.4",
+      "plugin_version": "0.0.5",
       "resolved": "github:NixOS/nixpkgs/a9858885e197f984d92d7fe64e9fff6b2e488d40#python312",
       "source": "devbox-search",
       "version": "3.12.3",
